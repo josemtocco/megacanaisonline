@@ -9,9 +9,13 @@ class Navegador:
         from playwright.sync_api import sync_playwright
         self.cfg = cfg
         self._pw = sync_playwright().start()
-        self._browser = self._pw.chromium.launch(args=["--no-sandbox"])
+        from .util import proxies
+        px = proxies()
+        self._browser = self._pw.chromium.launch(
+            args=["--no-sandbox", "--disable-blink-features=AutomationControlled"],
+            proxy={"server": px["https"]} if px else None)
         self._ctx = self._browser.new_context(
-            user_agent=cfg["user_agent"], locale="pt-BR",
+            user_agent=cfg["user_agent"], locale="pt-BR", timezone_id="America/Sao_Paulo",
             viewport={"width": 1280, "height": 900})
         self._rx = re.compile(cfg["regex_proxima"], re.I)
 
@@ -27,6 +31,33 @@ class Navegador:
             except Exception:
                 continue
         return None
+
+    def html(self, url, referer=None):
+        """Abre a página num Chromium real (passa por desafios simples do Cloudflare)."""
+        page = self._ctx.new_page()
+        try:
+            if referer:
+                page.set_extra_http_headers({"Referer": referer})
+            resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            for _ in range(8):  # aguarda "Just a moment..." / checagem de navegador
+                titulo = (page.title() or "").lower()
+                if "just a moment" not in titulo and "attention required" not in titulo:
+                    break
+                page.wait_for_timeout(2500)
+            else:
+                return None, None
+            if resp is not None and resp.status >= 400 and resp.status != 404:
+                log.warning("Navegador: HTTP %s em %s", resp.status, url)
+                return None, None
+            if resp is not None and resp.status == 404:
+                return None, None
+            page.wait_for_timeout(800)
+            return page.content(), page.url
+        except Exception as e:
+            log.warning("Navegador falhou em %s: %s", url, e)
+            return None, None
+        finally:
+            page.close()
 
     def coletar(self, url, extrair):
         page = self._ctx.new_page()

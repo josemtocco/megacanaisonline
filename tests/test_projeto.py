@@ -170,3 +170,19 @@ def test_08_stream_que_quebra_entra_em_carencia(site, tmp_path):
     finally:
         for b in (site.hls / "ok4").glob("*.bak"):
             b.rename(b.with_suffix(".ts"))
+
+
+def test_09_site_bloqueia_requests_e_tem_botao_js(site, tmp_path):
+    """Cloudflare 520 para clientes não-navegador + 'Carregar mais' só com JavaScript."""
+    site.fora, site.removidos, site.extras = False, set(), []
+    site.bloquear, site.ajax = True, True
+    try:
+        cfg = nova_cfg(site, usar_navegador="auto")
+        r = executar(cfg, tmp_path)
+        assert r["encontrados"] == 17                 # 12 + 5 canais da categoria AJAX
+        nomes = nomes_na_m3u(ler_m3u(tmp_path, cfg))
+        for i in range(1, 6):
+            assert f"Ajax {i}" in nomes               # inclui os que só surgem após cliques
+        assert len(nomes) == 14
+    finally:
+        site.bloquear = site.ajax = False

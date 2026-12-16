@@ -58,8 +58,12 @@ def executar(cfg, raiz=".", forcar=False, profundo=None):
     ativos_antes = len(est.listados(estado, limite))
     agora = _agora()
 
-    sess = Sessao(cfg)
-    ordem, itens, cats_falhas = coletar_tudo(sess, cfg, fabrica(cfg))
+    sess = Sessao(cfg, fabrica(cfg))
+    try:
+        ordem, itens, cats_falhas = coletar_tudo(sess, cfg)
+    except Exception:
+        sess.fechar()
+        raise
     if not itens:
         raise RuntimeError("Nenhum canal coletado: abortando sem alterar a lista.")
     if (not forcar and ativos_antes >= 10
@@ -69,8 +73,15 @@ def executar(cfg, raiz=".", forcar=False, profundo=None):
     log.info("Canais coletados: %d", len(itens))
 
     urls = list(dict.fromkeys(i["url"] for i in itens))
-    with ThreadPoolExecutor(cfg["trabalhadores"]) as ex:
-        resolvidos = dict(zip(urls, ex.map(lambda u: resolver(sess, u, cfg), urls)))
+    try:
+        if sess.usou_navegador:   # Playwright não é thread-safe: resolve em sequência
+            log.info("Site só abre via navegador: resolvendo streams em sequência")
+            resolvidos = {u: resolver(sess, u, cfg) for u in urls}
+        else:
+            with ThreadPoolExecutor(cfg["trabalhadores"]) as ex:
+                resolvidos = dict(zip(urls, ex.map(lambda u: resolver(sess, u, cfg), urls)))
+    finally:
+        sess.fechar()
     com_stream = {u: r for u, r in resolvidos.items() if r.get("stream")}
     log.info("Streams resolvidos: %d de %d", len(com_stream), len(urls))
 

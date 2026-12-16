@@ -7,7 +7,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from .util import (decodificar, host_base, limpar_nome, limpar_texto, log,
-                   nome_generico, normalizar, sem_fragmento)
+                   nome_generico, normalizar, proxies, sem_fragmento)
 
 RE_PAG = re.compile(r"/page/(\d+)|[?&](?:page|paged|pagina|pg|pag)=(\d+)", re.I)
 RE_IGNORAR_URL = re.compile(
@@ -19,37 +19,72 @@ RE_IGNORAR_URL = re.compile(
 
 
 class Sessao:
-    def __init__(self, cfg):
+    def __init__(self, cfg, fabrica_navegador=None):
         self.cfg = cfg
         self.s = requests.Session()
         self.s.headers.update({
             "User-Agent": cfg["user_agent"],
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,"
+                      "image/webp,*/*;q=0.8",
+            "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.6,en;q=0.5",
+            "Upgrade-Insecure-Requests": "1",
+            "Sec-Fetch-Dest": "document", "Sec-Fetch-Mode": "navigate",
+            "Sec-Fetch-Site": "none", "Sec-Fetch-User": "?1",
         })
+        if proxies():
+            self.s.proxies.update(proxies())
         self.base = cfg["base_url"]
+        self._fabrica = fabrica_navegador
+        self._nav = None
+        self._nav_tentado = False
+        self.usou_navegador = False
 
-    def get(self, url, referer=None):
+    def obter_navegador(self):
+        if self._nav is None and not self._nav_tentado and self._fabrica \
+                and self.cfg["usar_navegador"] != "nunca":
+            self._nav_tentado = True
+            self._nav = self._fabrica()
+        return self._nav
+
+    def fechar(self):
+        if self._nav is not None:
+            self._nav.fechar()
+        self._nav, self._nav_tentado = None, False
+
+    def _requests_get(self, url, referer):
         for t in range(self.cfg["tentativas"]):
             try:
                 h = {"Referer": referer} if referer else {}
                 r = self.s.get(url, timeout=self.cfg["timeout"], headers=h)
                 if r.status_code == 200:
                     time.sleep(self.cfg["atraso"])
-                    return r
+                    return r, False
                 if r.status_code in (404, 410):
-                    return None
+                    return None, True      # definitivo
                 log.warning("HTTP %s em %s", r.status_code, url)
             except requests.RequestException as e:
                 log.warning("Erro em %s: %s", url, e)
             time.sleep(1.5 * (t + 1))
-        return None
+        return None, False
+
+    def get(self, url, referer=None):
+        r, _ = self._requests_get(url, referer)
+        return r
 
     def html(self, url, referer=None):
-        r = self.get(url, referer)
-        if r is None:
+        r, definitivo = self._requests_get(url, referer)
+        if r is not None:
+            return decodificar(r), r.url
+        if definitivo:
             return None, None
-        return decodificar(r), r.url
+        nav = self.obter_navegador()       # bloqueado para o 'requests': tenta Chromium real
+        if nav is not None:
+            log.info("Tentando via navegador: %s", url)
+            html, final = nav.html(url, referer)
+            if html:
+                self.usou_navegador = True
+                return html, final
+        return None, None
 
 
 def numero_pagina(url):
@@ -76,7 +111,12 @@ def descobrir_categorias(sess, cfg):
         if final:
             sess.base = final
         return [(c["nome"], c["url"]) for c in manual]
-    html, final = sess.html(cfg["base_url"])
+    html = final = None
+    for base in [cfg["base_url"]] + list(cfg.get("base_urls_alternativas") or []):
+        html, final = sess.html(base)
+        if html:
+            break
+        log.warning("Não abriu %s; tentando próximo endereço, se houver", base)
     if not html:
         raise RuntimeError(f"Não foi possível abrir a página inicial: {cfg['base_url']}")
     sess.base = final
@@ -250,8 +290,9 @@ def tem_botao_ajax(html, cfg):
 def coletar_categoria(sess, cfg, nome, url, host, urls_categorias, navegador=None):
     """Retorna lista de itens, ou None se a categoria não pôde ser aberta."""
     modo = cfg["usar_navegador"]
-    if modo == "sempre" and navegador is not None:
-        return navegador.coletar(url, lambda h, u: extrair_itens(h, u, host, cfg, urls_categorias))
+    if modo == "sempre" and sess.obter_navegador() is not None:
+        return sess.obter_navegador().coletar(
+            url, lambda h, u: extrair_itens(h, u, host, cfg, urls_categorias))
     itens, vistos, visitadas = [], set(), set()
     atual, paginas, ajax = url, 0, False
     while atual and atual not in visitadas and paginas < cfg["max_paginas"]:
@@ -274,9 +315,9 @@ def coletar_categoria(sess, cfg, nome, url, host, urls_categorias, navegador=Non
         if prox is None and tem_botao_ajax(html, cfg):
             ajax = True
         atual = prox
-    if ajax and modo != "nunca" and navegador is not None:
+    if ajax and modo != "nunca" and sess.obter_navegador() is not None:
         log.info("  [%s] botão AJAX detectado: usando navegador", nome)
-        extra = navegador.coletar(url, lambda h, u: extrair_itens(h, u, host, cfg, urls_categorias))
+        extra = sess.obter_navegador().coletar(url, lambda h, u: extrair_itens(h, u, host, cfg, urls_categorias))
         for i in extra:
             if i["url"] not in vistos:
                 vistos.add(i["url"])
@@ -286,7 +327,7 @@ def coletar_categoria(sess, cfg, nome, url, host, urls_categorias, navegador=Non
     return itens
 
 
-def coletar_tudo(sess, cfg, navegador_fabrica=None):
+def coletar_tudo(sess, cfg):
     """Retorna (ordem_categorias, itens, categorias_com_falha)."""
     cats = descobrir_categorias(sess, cfg)
     log.info("Categorias encontradas: %s", [c[0] for c in cats])
@@ -294,18 +335,15 @@ def coletar_tudo(sess, cfg, navegador_fabrica=None):
     urls_cats = {u for _, u in cats} | {sess.base}
     if cfg["incluir_home_como_outros"]:
         cats = cats + [(cfg["nome_categoria_outros"], sess.base)]
-    navegador = None
     ordem, itens, falhas, vistos_global = [], [], set(), set()
     try:
-        if cfg["usar_navegador"] != "nunca" and navegador_fabrica:
-            navegador = navegador_fabrica()
         for nome, url in cats:
             ordem.append(nome)
             is_outros = cfg["incluir_home_como_outros"] and url == sess.base \
                 and nome == cfg["nome_categoria_outros"]
             log.info("Coletando categoria: %s (%s)", nome, url)
             res = coletar_categoria(sess, cfg, nome, url, host,
-                                    urls_cats, navegador)
+                                    urls_cats)
             if res is None:
                 falhas.add(nome)
                 log.error("Falha ao abrir a categoria %s", nome)
@@ -319,6 +357,5 @@ def coletar_tudo(sess, cfg, navegador_fabrica=None):
             if not is_outros:
                 vistos_global.update(i["url"] for i in res)
     finally:
-        if navegador is not None:
-            navegador.fechar()
+        pass
     return ordem, itens, falhas

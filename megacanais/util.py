@@ -54,3 +54,10 @@ def limpar_nome(nome):
         n = re.sub(r"\s*[-–|]\s*mega\s*canais.*$", "", n, flags=re.I)
         n = re.sub(r"\s+(ao vivo|online|gr[áa]tis)\s*$", "", n, flags=re.I)
     return n.strip(" -–|") or nome.strip()
+
+
+def proxies():
+    """Proxy opcional (ex.: brasileiro) via variável de ambiente PROXY_URL."""
+    import os
+    u = os.environ.get("PROXY_URL", "").strip()
+    return {"http": u, "https": u} if u else None

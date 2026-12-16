@@ -28,6 +28,8 @@ class Site:
         for seg in (self.hls / "quebrado").glob("*.ts"):
             seg.unlink()                       # playlist existe, segmentos não
         self.fora = False                      # simula site fora do ar
+        self.ajax = False                      # categoria com botão JS 'Carregar mais'
+        self.bloquear = False                  # 520 para clientes que não são navegador
         self.removidos = set()                 # slugs de canais que sumiram do site
         self.extras = []                       # canais novos
         self.httpd = ThreadingHTTPServer(("127.0.0.1", 0), self._handler())
@@ -54,6 +56,9 @@ class Site:
             "ab2": ("Aberto 2", "abertos", "direto:ok2"),
             "solto": ("Canal Solto", "home", "direto:ok3"),
         }
+        if self.ajax:
+            for i in range(1, 6):
+                base[f"aj{i}"] = (f"Ajax {i}", "ajax", "direto:ok1")
         for slug, nome, cat, tipo in self.extras:
             base[slug] = (nome, cat, tipo)
         return {k: v for k, v in base.items() if k not in self.removidos}
@@ -71,7 +76,8 @@ class Site:
     def _slugs(self, cat):
         extra = [s for s, _, ct, _ in self.extras if ct == cat]
         fixos = {"esportes": ["esp1", "esp2", "esp3", "esp4", "esp5", "esp6"],
-                 "filmes": ["fil1", "fil2", "fil3"], "abertos": ["ab1", "ab2"]}[cat]
+                 "filmes": ["fil1", "fil2", "fil3"], "abertos": ["ab1", "ab2"],
+                 "ajax": ["aj1", "aj2", "aj3", "aj4", "aj5"]}[cat]
         return fixos + [e for e in extra if e not in fixos]
 
     def pagina(self, path, query):
@@ -79,6 +85,7 @@ class Site:
                 '<li><a href="/categoria/esportes/">Esportes</a></li>'
                 '<li><a href="/categoria/filmes/">Filmes e Séries</a></li>'
                 '<li><a href="/categoria/abertos/">Canais Abertos</a></li>'
+                + ('<li><a href="/categoria/ajax/">Ajax</a></li>' if self.ajax else "") +
                 '<li><a href="/contato/">Contato</a></li></ul></nav>')
         if path == "/":
             return menu + "<main>" + self._cards(["esp1", "solto"]) + "</main>"
@@ -97,6 +104,18 @@ class Site:
             rot = "Mais postagens" if n == 1 else "Carregar mais"
             return (menu + "<main>" + self._cards(blocos[n]) + "</main>"
                     f'<a href="/categoria/filmes/?pagina={n+1}">{rot}</a>')
+        if path.startswith("/categoria/ajax/"):
+            sl = self._slugs("ajax")
+            js = ("<script>let n=0;document.getElementById('lm').onclick=async()=>{n++;"
+                  "const r=await fetch('/api/ajax?n='+n);const t=await r.text();"
+                  "document.querySelector('main').insertAdjacentHTML('beforeend',t);"
+                  "if(!t.trim()){document.getElementById('lm').remove()}}</script>")
+            return (menu + "<main>" + self._cards(sl[0:2]) + "</main>"
+                    '<button class="load-more" id="lm">Carregar mais</button>' + js)
+        if path == "/api/ajax":
+            sl = self._slugs("ajax")
+            n = int(query.get("n", ["1"])[0])
+            return self._cards({1: sl[2:4], 2: sl[4:]}.get(n, []))
         if path.startswith("/categoria/abertos/"):
             return menu + "<main>" + self._cards(self._slugs("abertos")) + "</main>"
         if path.startswith("/canal/"):
@@ -155,6 +174,9 @@ class Site:
                 u = urlparse(self.path)
                 if site.fora:
                     return self._enviar(500, "erro")
+                if (site.bloquear and not self.headers.get("sec-ch-ua")
+                        and not u.path.startswith(("/hls/", "/protegido/"))):
+                    return self._enviar(520, "origin error")
                 if u.path.startswith("/falso/"):
                     return self._enviar(200, "<html>não sou playlist</html>")
                 for pref, exigir in (("/hls/", False), ("/protegido/", True)):

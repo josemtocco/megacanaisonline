@@ -6,7 +6,7 @@ from urllib.parse import urljoin
 
 import requests
 
-from .util import origem
+from .util import origem, proxies
 
 
 def _headers(cfg, referer):
@@ -23,7 +23,8 @@ def _ler(url, cfg, referer, limite=512 * 1024, range_=None):
     h = _headers(cfg, referer)
     if range_:
         h["Range"] = range_
-    r = requests.get(url, headers=h, timeout=cfg["timeout_teste"], stream=True)
+    r = requests.get(url, headers=h, timeout=cfg["timeout_teste"], stream=True,
+                     proxies=proxies())
     try:
         corpo = b"".join(islice(r.iter_content(65536), max(1, limite // 65536)))[:limite]
     finally:

@@ -39,6 +39,19 @@ atualizando sozinha a cada 6 horas pelo GitHub Actions.
 - Se quase todos os testes falham (ex.: o GitHub roda nos EUA e os streams são só para o Brasil),
   os testes são ignorados naquela rodada para não esvaziar a lista (aparece no `relatorio.md`).
 
+## Se der "HTTP 520" / 403 / "Não foi possível abrir a página inicial"
+
+520 é erro do Cloudflare (a frente do site): o site fora do ar, ou bloqueando o IP/cliente do GitHub.
+O projeto já tenta, nesta ordem: cabeçalhos de navegador → Chromium real (Playwright) →
+endereços alternativos (`base_urls_alternativas` no `config.json`). Se ainda falhar:
+
+1. Abra o site no celular/PC. Se não abrir, o domínio caiu ou mudou: troque `base_url` no `config.json`.
+2. Se abre no navegador mas falha no GitHub, é bloqueio de IP de datacenter. Soluções:
+   - **Proxy brasileiro**: crie o secret `PROXY_URL` em Settings → Secrets and variables → Actions
+     (formato `http://usuario:senha@host:porta`). Também ajuda quando os streams só abrem no Brasil.
+   - **Runner próprio** (PC/Raspberry em casa, IP residencial): o workflow roda igual, usando
+     `runs-on: self-hosted`.
+
 ## Calibrar no site real (importante na 1ª vez)
 
 Este projeto foi testado contra um site simulado, não contra o site real. Rode:
