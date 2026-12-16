@@ -43,6 +43,8 @@ jobs:
         continue-on-error: true   # o site falso exige ffmpeg; não bloqueia a atualização
 
       - name: Atualizar lista
+        env:
+          PROXY_URL: ${{ secrets.PROXY_URL }}   # opcional: proxy brasileiro (http://usuario:senha@host:porta)
         run: python -m megacanais.atualizar ${{ inputs.profundo == true && '--profundo' || '' }}
 
       - name: Publicar alterações
