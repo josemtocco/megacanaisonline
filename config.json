@@ -1,0 +1,13 @@
+{
+  "base_url": "https://megacanaisonline.fit/",
+  "arquivo_m3u": "megacanaisonline.m3u",
+  "falhas_para_remover": 6,
+  "usar_navegador": "auto",
+  "testar_links": true,
+  "teste_profundo": false,
+  "categorias": [],
+  "filtro_url_categoria": "",
+  "ignorar_categorias": ["Início", "Inicio", "Home", "Contato", "DMCA", "Sobre", "Termos", "Política de Privacidade", "Login", "Cadastro", "Blog", "Apps", "Aplicativo", "Baixar App"],
+  "incluir_home_como_outros": true,
+  "nome_categoria_outros": "Outros"
+}
