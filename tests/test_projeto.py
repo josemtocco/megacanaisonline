@@ -19,7 +19,7 @@ def site(tmp_path_factory):
 
 def nova_cfg(site, **extra):
     cfg = cfgmod.carregar(None)
-    cfg.update(base_url=site.url + "/", usar_navegador="nunca", atraso=0, tentativas=1,
+    cfg.update(base_url=site.url + "/", base_urls_alternativas=[], usar_navegador="nunca", atraso=0, tentativas=1,
                timeout=5, timeout_teste=5, trabalhadores=4, segundos_ffmpeg=3, timeout_ffmpeg=30)
     cfg.update(extra)
     return cfg

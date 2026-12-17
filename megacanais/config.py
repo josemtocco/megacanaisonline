@@ -5,7 +5,7 @@ from pathlib import Path
 
 PADRAO = {
     "base_url": "https://megacanaisonline.fit/",
-    "base_urls_alternativas": ["https://megacanaisonline.pro/"],  # espelhos, tentados em ordem
+    "base_urls_alternativas": [],   # espelhos do site, tentados em ordem se base_url não abrir
     "arquivo_m3u": "megacanaisonline.m3u",
     "user_agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                    "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"),
