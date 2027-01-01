@@ -1,6 +1,6 @@
 # Relatório da última atualização
 
-- Execução: 2026-12-31T23:14:39Z (nº 3)
+- Execução: 2027-01-01T05:48:16Z (nº 4)
 - Canais encontrados no site: 148
 - Streams resolvidos: 0
 - Testes OK: 0 / 0
@@ -14,103 +14,103 @@
 
 ## Em carência (inativos há menos de 6 atualizações)
 
-- Outros / 24H Chaves: 3/6 — stream não encontrado
-- Outros / 24H Dragon Ball Z: 3/6 — stream não encontrado
-- Outros / 24H Friends: 3/6 — stream não encontrado
-- Outros / 24H Naruto Clássico: 3/6 — stream não encontrado
-- Outros / 24H Os Simpsons: 3/6 — stream não encontrado
-- Outros / 24H Pica Pau: 3/6 — stream não encontrado
-- Outros / 24H Todo Mundo Odeia o Cris: 3/6 — stream não encontrado
-- Outros / A Fazenda 18 - 1: 3/6 — stream não encontrado
-- Outros / A Fazenda 18 - 2: 3/6 — stream não encontrado
-- Outros / A Fazenda 18 - 3: 3/6 — stream não encontrado
-- Outros / A Fazenda 18 - 4: 3/6 — stream não encontrado
-- Outros / A Fazenda 18 - 5: 3/6 — stream não encontrado
-- Outros / Adult Swim: 3/6 — stream não encontrado
-- Outros / AE: 3/6 — stream não encontrado
-- Outros / AMC: 3/6 — stream não encontrado
-- Outros / Animal Planet: 3/6 — stream não encontrado
-- Outros / Aparecida: 3/6 — stream não encontrado
-- Outros / AXN: 3/6 — stream não encontrado
-- Outros / Band News: 3/6 — stream não encontrado
-- Outros / Band RJ: 3/6 — stream não encontrado
-- Outros / Band SP: 3/6 — stream não encontrado
-- Outros / Band Sports: 3/6 — stream não encontrado
-- Outros / Canção Nova: 3/6 — stream não encontrado
-- Outros / Cartoon Network: 3/6 — stream não encontrado
-- Outros / Cartoonito: 3/6 — stream não encontrado
-- Outros / CazeTV 1: 3/6 — stream não encontrado
-- Outros / CazeTV 2: 3/6 — stream não encontrado
-- Outros / CazeTV 3: 3/6 — stream não encontrado
-- Outros / Cinemax: 3/6 — stream não encontrado
-- Outros / CNN Brasil: 3/6 — stream não encontrado
-- Outros / Combate: 3/6 — stream não encontrado
-- Outros / Cultura: 3/6 — stream não encontrado
-- Outros / Discovery Channel: 3/6 — stream não encontrado
-- Outros / Discovery H&H: 3/6 — stream não encontrado
-- Outros / Discovery ID: 3/6 — stream não encontrado
-- Outros / Discovery Kids: 3/6 — stream não encontrado
-- Outros / Discovery Science: 3/6 — stream não encontrado
-- Outros / Discovery Theater: 3/6 — stream não encontrado
-- Outros / Discovery Turbo: 3/6 — stream não encontrado
-- Outros / Discovery World: 3/6 — stream não encontrado
-- Outros / Disney Plus 1: 3/6 — stream não encontrado
-- Outros / Disney Plus 2: 3/6 — stream não encontrado
-- Outros / Disney Plus 3: 3/6 — stream não encontrado
-- Outros / Espn 2: 3/6 — stream não encontrado
-- Outros / Espn 3: 3/6 — stream não encontrado
-- Outros / Espn 4: 3/6 — stream não encontrado
-- Outros / Espn 5: 3/6 — stream não encontrado
-- Outros / Espn 6: 3/6 — stream não encontrado
-- Outros / Espn: 3/6 — stream não encontrado
-- Outros / Food Network: 3/6 — stream não encontrado
-- Outros / Globo AM: 3/6 — stream não encontrado
-- Outros / Globo CE: 3/6 — stream não encontrado
-- Outros / Globo DF: 3/6 — stream não encontrado
-- Outros / Globo ES: 3/6 — stream não encontrado
-- Outros / Globo GO: 3/6 — stream não encontrado
-- Outros / Globo MG: 3/6 — stream não encontrado
-- Outros / Globo News: 3/6 — stream não encontrado
-- Outros / Globo Novelas: 3/6 — stream não encontrado
-- Outros / Globo PB: 3/6 — stream não encontrado
-- Outros / Globo PE: 3/6 — stream não encontrado
-- Outros / GLOBO RBS TV Pelotas FHD: 3/6 — stream não encontrado
-- Outros / Globo RJ: 3/6 — stream não encontrado
-- Outros / Globo RS: 3/6 — stream não encontrado
-- Outros / Globo SP: 3/6 — stream não encontrado
-- Outros / Gloob: 3/6 — stream não encontrado
-- Outros / GNT: 3/6 — stream não encontrado
-- Outros / HBO 2: 3/6 — stream não encontrado
-- Outros / HBO Family: 3/6 — stream não encontrado
-- Outros / HBO Mundi: 3/6 — stream não encontrado
-- Outros / HBO Plus: 3/6 — stream não encontrado
-- Outros / HBO POP: 3/6 — stream não encontrado
-- Outros / HBO Xtreme: 3/6 — stream não encontrado
-- Outros / HBO: 3/6 — stream não encontrado
-- Outros / HGTV: 3/6 — stream não encontrado
-- Outros / History 2: 3/6 — stream não encontrado
-- Outros / History: 3/6 — stream não encontrado
-- Outros / Master chef: 3/6 — stream não encontrado
-- Outros / Max - 1: 3/6 — stream não encontrado
-- Outros / Max - 2: 3/6 — stream não encontrado
-- Outros / Max - 3: 3/6 — stream não encontrado
-- Outros / Megapix: 3/6 — stream não encontrado
-- Outros / MTV: 3/6 — stream não encontrado
-- Outros / Multishow: 3/6 — stream não encontrado
-- Outros / OFF: 3/6 — stream não encontrado
-- Outros / Paramount Plus 2: 3/6 — stream não encontrado
-- Outros / Paramount Plus: 3/6 — stream não encontrado
-- Outros / Play Boy: 3/6 — stream não encontrado
-- Outros / Premiere 1: 3/6 — stream não encontrado
-- Outros / Premiere 2: 3/6 — stream não encontrado
-- Outros / Premiere 3: 3/6 — stream não encontrado
-- Outros / Premiere 4: 3/6 — stream não encontrado
-- Outros / Premiere 5: 3/6 — stream não encontrado
-- Outros / Premiere 6: 3/6 — stream não encontrado
-- Outros / Premiere 7: 3/6 — stream não encontrado
-- Outros / Premiere 8: 3/6 — stream não encontrado
-- Outros / Prime Video 2: 3/6 — stream não encontrado
-- Outros / Prime Video 3: 3/6 — stream não encontrado
-- Outros / Prime Video 4: 3/6 — stream não encontrado
-- Outros / Prime Video: 3/6 — stream não encontrado
-- Outros / PT - A Bola: 3/6 — stream não encontrado
+- Outros / 24H Chaves: 4/6 — stream não encontrado
+- Outros / 24H Dragon Ball Z: 4/6 — stream não encontrado
+- Outros / 24H Friends: 4/6 — stream não encontrado
+- Outros / 24H Naruto Clássico: 4/6 — stream não encontrado
+- Outros / 24H Os Simpsons: 4/6 — stream não encontrado
+- Outros / 24H Pica Pau: 4/6 — stream não encontrado
+- Outros / 24H Todo Mundo Odeia o Cris: 4/6 — stream não encontrado
+- Outros / A Fazenda 18 - 1: 4/6 — stream não encontrado
+- Outros / A Fazenda 18 - 2: 4/6 — stream não encontrado
+- Outros / A Fazenda 18 - 3: 4/6 — stream não encontrado
+- Outros / A Fazenda 18 - 4: 4/6 — stream não encontrado
+- Outros / A Fazenda 18 - 5: 4/6 — stream não encontrado
+- Outros / Adult Swim: 4/6 — stream não encontrado
+- Outros / AE: 4/6 — stream não encontrado
+- Outros / AMC: 4/6 — stream não encontrado
+- Outros / Animal Planet: 4/6 — stream não encontrado
+- Outros / Aparecida: 4/6 — stream não encontrado
+- Outros / AXN: 4/6 — stream não encontrado
+- Outros / Band News: 4/6 — stream não encontrado
+- Outros / Band RJ: 4/6 — stream não encontrado
+- Outros / Band SP: 4/6 — stream não encontrado
+- Outros / Band Sports: 4/6 — stream não encontrado
+- Outros / Canção Nova: 4/6 — stream não encontrado
+- Outros / Cartoon Network: 4/6 — stream não encontrado
+- Outros / Cartoonito: 4/6 — stream não encontrado
+- Outros / CazeTV 1: 4/6 — stream não encontrado
+- Outros / CazeTV 2: 4/6 — stream não encontrado
+- Outros / CazeTV 3: 4/6 — stream não encontrado
+- Outros / Cinemax: 4/6 — stream não encontrado
+- Outros / CNN Brasil: 4/6 — stream não encontrado
+- Outros / Combate: 4/6 — stream não encontrado
+- Outros / Cultura: 4/6 — stream não encontrado
+- Outros / Discovery Channel: 4/6 — stream não encontrado
+- Outros / Discovery H&H: 4/6 — stream não encontrado
+- Outros / Discovery ID: 4/6 — stream não encontrado
+- Outros / Discovery Kids: 4/6 — stream não encontrado
+- Outros / Discovery Science: 4/6 — stream não encontrado
+- Outros / Discovery Theater: 4/6 — stream não encontrado
+- Outros / Discovery Turbo: 4/6 — stream não encontrado
+- Outros / Discovery World: 4/6 — stream não encontrado
+- Outros / Disney Plus 1: 4/6 — stream não encontrado
+- Outros / Disney Plus 2: 4/6 — stream não encontrado
+- Outros / Disney Plus 3: 4/6 — stream não encontrado
+- Outros / Espn 2: 4/6 — stream não encontrado
+- Outros / Espn 3: 4/6 — stream não encontrado
+- Outros / Espn 4: 4/6 — stream não encontrado
+- Outros / Espn 5: 4/6 — stream não encontrado
+- Outros / Espn 6: 4/6 — stream não encontrado
+- Outros / Espn: 4/6 — stream não encontrado
+- Outros / Food Network: 4/6 — stream não encontrado
+- Outros / Globo AM: 4/6 — stream não encontrado
+- Outros / Globo CE: 4/6 — stream não encontrado
+- Outros / Globo DF: 4/6 — stream não encontrado
+- Outros / Globo ES: 4/6 — stream não encontrado
+- Outros / Globo GO: 4/6 — stream não encontrado
+- Outros / Globo MG: 4/6 — stream não encontrado
+- Outros / Globo News: 4/6 — stream não encontrado
+- Outros / Globo Novelas: 4/6 — stream não encontrado
+- Outros / Globo PB: 4/6 — stream não encontrado
+- Outros / Globo PE: 4/6 — stream não encontrado
+- Outros / GLOBO RBS TV Pelotas FHD: 4/6 — stream não encontrado
+- Outros / Globo RJ: 4/6 — stream não encontrado
+- Outros / Globo RS: 4/6 — stream não encontrado
+- Outros / Globo SP: 4/6 — stream não encontrado
+- Outros / Gloob: 4/6 — stream não encontrado
+- Outros / GNT: 4/6 — stream não encontrado
+- Outros / HBO 2: 4/6 — stream não encontrado
+- Outros / HBO Family: 4/6 — stream não encontrado
+- Outros / HBO Mundi: 4/6 — stream não encontrado
+- Outros / HBO Plus: 4/6 — stream não encontrado
+- Outros / HBO POP: 4/6 — stream não encontrado
+- Outros / HBO Xtreme: 4/6 — stream não encontrado
+- Outros / HBO: 4/6 — stream não encontrado
+- Outros / HGTV: 4/6 — stream não encontrado
+- Outros / History 2: 4/6 — stream não encontrado
+- Outros / History: 4/6 — stream não encontrado
+- Outros / Master chef: 4/6 — stream não encontrado
+- Outros / Max - 1: 4/6 — stream não encontrado
+- Outros / Max - 2: 4/6 — stream não encontrado
+- Outros / Max - 3: 4/6 — stream não encontrado
+- Outros / Megapix: 4/6 — stream não encontrado
+- Outros / MTV: 4/6 — stream não encontrado
+- Outros / Multishow: 4/6 — stream não encontrado
+- Outros / OFF: 4/6 — stream não encontrado
+- Outros / Paramount Plus 2: 4/6 — stream não encontrado
+- Outros / Paramount Plus: 4/6 — stream não encontrado
+- Outros / Play Boy: 4/6 — stream não encontrado
+- Outros / Premiere 1: 4/6 — stream não encontrado
+- Outros / Premiere 2: 4/6 — stream não encontrado
+- Outros / Premiere 3: 4/6 — stream não encontrado
+- Outros / Premiere 4: 4/6 — stream não encontrado
+- Outros / Premiere 5: 4/6 — stream não encontrado
+- Outros / Premiere 6: 4/6 — stream não encontrado
+- Outros / Premiere 7: 4/6 — stream não encontrado
+- Outros / Premiere 8: 4/6 — stream não encontrado
+- Outros / Prime Video 2: 4/6 — stream não encontrado
+- Outros / Prime Video 3: 4/6 — stream não encontrado
+- Outros / Prime Video 4: 4/6 — stream não encontrado
+- Outros / Prime Video: 4/6 — stream não encontrado
+- Outros / PT - A Bola: 4/6 — stream não encontrado
