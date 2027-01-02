@@ -1,116 +1,164 @@
 # Relatório da última atualização
 
-- Execução: 2027-01-01T14:40:49Z (nº 5)
+- Execução: 2027-01-02T05:14:55Z (nº 6)
 - Canais encontrados no site: 148
 - Streams resolvidos: 0
 - Testes OK: 0 / 0
 - Na lista M3U: 0
-- Novos: 0 | Removidos agora: 0 | Em carência: 148
+- Novos: 0 | Removidos agora: 148 | Em carência: 0
 
 ## Canais por categoria
 
 - Consultar o guia →: 0
 - Outros: 0
 
-## Em carência (inativos há menos de 6 atualizações)
+## Removidos nesta execução
 
-- Outros / 24H Chaves: 5/6 — stream não encontrado
-- Outros / 24H Dragon Ball Z: 5/6 — stream não encontrado
-- Outros / 24H Friends: 5/6 — stream não encontrado
-- Outros / 24H Naruto Clássico: 5/6 — stream não encontrado
-- Outros / 24H Os Simpsons: 5/6 — stream não encontrado
-- Outros / 24H Pica Pau: 5/6 — stream não encontrado
-- Outros / 24H Todo Mundo Odeia o Cris: 5/6 — stream não encontrado
-- Outros / A Fazenda 18 - 1: 5/6 — stream não encontrado
-- Outros / A Fazenda 18 - 2: 5/6 — stream não encontrado
-- Outros / A Fazenda 18 - 3: 5/6 — stream não encontrado
-- Outros / A Fazenda 18 - 4: 5/6 — stream não encontrado
-- Outros / A Fazenda 18 - 5: 5/6 — stream não encontrado
-- Outros / Adult Swim: 5/6 — stream não encontrado
-- Outros / AE: 5/6 — stream não encontrado
-- Outros / AMC: 5/6 — stream não encontrado
-- Outros / Animal Planet: 5/6 — stream não encontrado
-- Outros / Aparecida: 5/6 — stream não encontrado
-- Outros / AXN: 5/6 — stream não encontrado
-- Outros / Band News: 5/6 — stream não encontrado
-- Outros / Band RJ: 5/6 — stream não encontrado
-- Outros / Band SP: 5/6 — stream não encontrado
-- Outros / Band Sports: 5/6 — stream não encontrado
-- Outros / Canção Nova: 5/6 — stream não encontrado
-- Outros / Cartoon Network: 5/6 — stream não encontrado
-- Outros / Cartoonito: 5/6 — stream não encontrado
-- Outros / CazeTV 1: 5/6 — stream não encontrado
-- Outros / CazeTV 2: 5/6 — stream não encontrado
-- Outros / CazeTV 3: 5/6 — stream não encontrado
-- Outros / Cinemax: 5/6 — stream não encontrado
-- Outros / CNN Brasil: 5/6 — stream não encontrado
-- Outros / Combate: 5/6 — stream não encontrado
-- Outros / Cultura: 5/6 — stream não encontrado
-- Outros / Discovery Channel: 5/6 — stream não encontrado
-- Outros / Discovery H&H: 5/6 — stream não encontrado
-- Outros / Discovery ID: 5/6 — stream não encontrado
-- Outros / Discovery Kids: 5/6 — stream não encontrado
-- Outros / Discovery Science: 5/6 — stream não encontrado
-- Outros / Discovery Theater: 5/6 — stream não encontrado
-- Outros / Discovery Turbo: 5/6 — stream não encontrado
-- Outros / Discovery World: 5/6 — stream não encontrado
-- Outros / Disney Plus 1: 5/6 — stream não encontrado
-- Outros / Disney Plus 2: 5/6 — stream não encontrado
-- Outros / Disney Plus 3: 5/6 — stream não encontrado
-- Outros / Espn 2: 5/6 — stream não encontrado
-- Outros / Espn 3: 5/6 — stream não encontrado
-- Outros / Espn 4: 5/6 — stream não encontrado
-- Outros / Espn 5: 5/6 — stream não encontrado
-- Outros / Espn 6: 5/6 — stream não encontrado
-- Outros / Espn: 5/6 — stream não encontrado
-- Outros / Food Network: 5/6 — stream não encontrado
-- Outros / Globo AM: 5/6 — stream não encontrado
-- Outros / Globo CE: 5/6 — stream não encontrado
-- Outros / Globo DF: 5/6 — stream não encontrado
-- Outros / Globo ES: 5/6 — stream não encontrado
-- Outros / Globo GO: 5/6 — stream não encontrado
-- Outros / Globo MG: 5/6 — stream não encontrado
-- Outros / Globo News: 5/6 — stream não encontrado
-- Outros / Globo Novelas: 5/6 — stream não encontrado
-- Outros / Globo PB: 5/6 — stream não encontrado
-- Outros / Globo PE: 5/6 — stream não encontrado
-- Outros / GLOBO RBS TV Pelotas FHD: 5/6 — stream não encontrado
-- Outros / Globo RJ: 5/6 — stream não encontrado
-- Outros / Globo RS: 5/6 — stream não encontrado
-- Outros / Globo SP: 5/6 — stream não encontrado
-- Outros / Gloob: 5/6 — stream não encontrado
-- Outros / GNT: 5/6 — stream não encontrado
-- Outros / HBO 2: 5/6 — stream não encontrado
-- Outros / HBO Family: 5/6 — stream não encontrado
-- Outros / HBO Mundi: 5/6 — stream não encontrado
-- Outros / HBO Plus: 5/6 — stream não encontrado
-- Outros / HBO POP: 5/6 — stream não encontrado
-- Outros / HBO Xtreme: 5/6 — stream não encontrado
-- Outros / HBO: 5/6 — stream não encontrado
-- Outros / HGTV: 5/6 — stream não encontrado
-- Outros / History 2: 5/6 — stream não encontrado
-- Outros / History: 5/6 — stream não encontrado
-- Outros / Master chef: 5/6 — stream não encontrado
-- Outros / Max - 1: 5/6 — stream não encontrado
-- Outros / Max - 2: 5/6 — stream não encontrado
-- Outros / Max - 3: 5/6 — stream não encontrado
-- Outros / Megapix: 5/6 — stream não encontrado
-- Outros / MTV: 5/6 — stream não encontrado
-- Outros / Multishow: 5/6 — stream não encontrado
-- Outros / OFF: 5/6 — stream não encontrado
-- Outros / Paramount Plus 2: 5/6 — stream não encontrado
-- Outros / Paramount Plus: 5/6 — stream não encontrado
-- Outros / Play Boy: 5/6 — stream não encontrado
-- Outros / Premiere 1: 5/6 — stream não encontrado
-- Outros / Premiere 2: 5/6 — stream não encontrado
-- Outros / Premiere 3: 5/6 — stream não encontrado
-- Outros / Premiere 4: 5/6 — stream não encontrado
-- Outros / Premiere 5: 5/6 — stream não encontrado
-- Outros / Premiere 6: 5/6 — stream não encontrado
-- Outros / Premiere 7: 5/6 — stream não encontrado
-- Outros / Premiere 8: 5/6 — stream não encontrado
-- Outros / Prime Video 2: 5/6 — stream não encontrado
-- Outros / Prime Video 3: 5/6 — stream não encontrado
-- Outros / Prime Video 4: 5/6 — stream não encontrado
-- Outros / Prime Video: 5/6 — stream não encontrado
-- Outros / PT - A Bola: 5/6 — stream não encontrado
+- Outros|https://megacanaisonline.fit/c/24h-chaves/
+- Outros|https://megacanaisonline.fit/c/24h-dragon-ball-z/
+- Outros|https://megacanaisonline.fit/c/24h-friends/
+- Outros|https://megacanaisonline.fit/c/24h-naruto-classico/
+- Outros|https://megacanaisonline.fit/c/24h-os-simpsons/
+- Outros|https://megacanaisonline.fit/c/24h-pica-pau/
+- Outros|https://megacanaisonline.fit/c/24h-todo-mundo-odeia-o-cris/
+- Outros|https://megacanaisonline.fit/c/a-fazenda-18-1/
+- Outros|https://megacanaisonline.fit/c/a-fazenda-18-2/
+- Outros|https://megacanaisonline.fit/c/a-fazenda-18-3/
+- Outros|https://megacanaisonline.fit/c/a-fazenda-18-4/
+- Outros|https://megacanaisonline.fit/c/a-fazenda-18-5/
+- Outros|https://megacanaisonline.fit/c/adult-swim/
+- Outros|https://megacanaisonline.fit/c/ae/
+- Outros|https://megacanaisonline.fit/c/amc/
+- Outros|https://megacanaisonline.fit/c/animal-planet/
+- Outros|https://megacanaisonline.fit/c/aparecida/
+- Outros|https://megacanaisonline.fit/c/axn/
+- Outros|https://megacanaisonline.fit/c/band-news/
+- Outros|https://megacanaisonline.fit/c/band-rj/
+- Outros|https://megacanaisonline.fit/c/band-sp/
+- Outros|https://megacanaisonline.fit/c/band-sports/
+- Outros|https://megacanaisonline.fit/c/cancao-nova/
+- Outros|https://megacanaisonline.fit/c/cartoon-network/
+- Outros|https://megacanaisonline.fit/c/cartoonito/
+- Outros|https://megacanaisonline.fit/c/cazetv-1/
+- Outros|https://megacanaisonline.fit/c/cazetv-2/
+- Outros|https://megacanaisonline.fit/c/cazetv-3/
+- Outros|https://megacanaisonline.fit/c/cinemax/
+- Outros|https://megacanaisonline.fit/c/cnn-brasil/
+- Outros|https://megacanaisonline.fit/c/combate/
+- Outros|https://megacanaisonline.fit/c/cultura/
+- Outros|https://megacanaisonline.fit/c/discovery-channel/
+- Outros|https://megacanaisonline.fit/c/discovery-h-h/
+- Outros|https://megacanaisonline.fit/c/discovery-id/
+- Outros|https://megacanaisonline.fit/c/discovery-kids/
+- Outros|https://megacanaisonline.fit/c/discovery-science/
+- Outros|https://megacanaisonline.fit/c/discovery-theater/
+- Outros|https://megacanaisonline.fit/c/discovery-turbo/
+- Outros|https://megacanaisonline.fit/c/discovery-world/
+- Outros|https://megacanaisonline.fit/c/disney-plus-1/
+- Outros|https://megacanaisonline.fit/c/disney-plus-2/
+- Outros|https://megacanaisonline.fit/c/disney-plus-3/
+- Outros|https://megacanaisonline.fit/c/espn-2/
+- Outros|https://megacanaisonline.fit/c/espn-3/
+- Outros|https://megacanaisonline.fit/c/espn-4/
+- Outros|https://megacanaisonline.fit/c/espn-5/
+- Outros|https://megacanaisonline.fit/c/espn-6/
+- Outros|https://megacanaisonline.fit/c/espn/
+- Outros|https://megacanaisonline.fit/c/food-network/
+- Outros|https://megacanaisonline.fit/c/globo-am/
+- Outros|https://megacanaisonline.fit/c/globo-ce/
+- Outros|https://megacanaisonline.fit/c/globo-df/
+- Outros|https://megacanaisonline.fit/c/globo-es/
+- Outros|https://megacanaisonline.fit/c/globo-go/
+- Outros|https://megacanaisonline.fit/c/globo-mg/
+- Outros|https://megacanaisonline.fit/c/globo-news/
+- Outros|https://megacanaisonline.fit/c/globo-novelas/
+- Outros|https://megacanaisonline.fit/c/globo-pb/
+- Outros|https://megacanaisonline.fit/c/globo-pe/
+- Outros|https://megacanaisonline.fit/c/globo-rbs-tv-pelotas-fhd/
+- Outros|https://megacanaisonline.fit/c/globo-rj/
+- Outros|https://megacanaisonline.fit/c/globo-rs/
+- Outros|https://megacanaisonline.fit/c/globo-sp/
+- Outros|https://megacanaisonline.fit/c/gloob/
+- Outros|https://megacanaisonline.fit/c/gnt/
+- Outros|https://megacanaisonline.fit/c/hbo-2/
+- Outros|https://megacanaisonline.fit/c/hbo-family/
+- Outros|https://megacanaisonline.fit/c/hbo-mundi/
+- Outros|https://megacanaisonline.fit/c/hbo-plus/
+- Outros|https://megacanaisonline.fit/c/hbo-pop/
+- Outros|https://megacanaisonline.fit/c/hbo-xtreme/
+- Outros|https://megacanaisonline.fit/c/hbo/
+- Outros|https://megacanaisonline.fit/c/hgtv/
+- Outros|https://megacanaisonline.fit/c/history-2/
+- Outros|https://megacanaisonline.fit/c/history/
+- Outros|https://megacanaisonline.fit/c/master-chef/
+- Outros|https://megacanaisonline.fit/c/max-1/
+- Outros|https://megacanaisonline.fit/c/max-2/
+- Outros|https://megacanaisonline.fit/c/max-3/
+- Outros|https://megacanaisonline.fit/c/megapix/
+- Outros|https://megacanaisonline.fit/c/mtv/
+- Outros|https://megacanaisonline.fit/c/multishow/
+- Outros|https://megacanaisonline.fit/c/off/
+- Outros|https://megacanaisonline.fit/c/paramount-plus-2/
+- Outros|https://megacanaisonline.fit/c/paramount-plus/
+- Outros|https://megacanaisonline.fit/c/play-boy/
+- Outros|https://megacanaisonline.fit/c/premiere-1/
+- Outros|https://megacanaisonline.fit/c/premiere-2/
+- Outros|https://megacanaisonline.fit/c/premiere-3/
+- Outros|https://megacanaisonline.fit/c/premiere-4/
+- Outros|https://megacanaisonline.fit/c/premiere-5/
+- Outros|https://megacanaisonline.fit/c/premiere-6/
+- Outros|https://megacanaisonline.fit/c/premiere-7/
+- Outros|https://megacanaisonline.fit/c/premiere-8/
+- Outros|https://megacanaisonline.fit/c/prime-video-2/
+- Outros|https://megacanaisonline.fit/c/prime-video-3/
+- Outros|https://megacanaisonline.fit/c/prime-video-4/
+- Outros|https://megacanaisonline.fit/c/prime-video/
+- Outros|https://megacanaisonline.fit/c/pt-a-bola/
+- Outros|https://megacanaisonline.fit/c/pt-benfica-tv/
+- Outros|https://megacanaisonline.fit/c/pt-canal-11/
+- Outros|https://megacanaisonline.fit/c/pt-eleven-1/
+- Outros|https://megacanaisonline.fit/c/pt-eleven-2/
+- Outros|https://megacanaisonline.fit/c/pt-eleven-3/
+- Outros|https://megacanaisonline.fit/c/pt-sporttv-1/
+- Outros|https://megacanaisonline.fit/c/pt-sporttv-2/
+- Outros|https://megacanaisonline.fit/c/pt-sporttv-3/
+- Outros|https://megacanaisonline.fit/c/pt-sporttv-4/
+- Outros|https://megacanaisonline.fit/c/pt-sporttv-5/
+- Outros|https://megacanaisonline.fit/c/pt-sporttv-6/
+- Outros|https://megacanaisonline.fit/c/pt-sporttv-7/
+- Outros|https://megacanaisonline.fit/c/record-go/
+- Outros|https://megacanaisonline.fit/c/record-mg/
+- Outros|https://megacanaisonline.fit/c/record-rj/
+- Outros|https://megacanaisonline.fit/c/record-sp/
+- Outros|https://megacanaisonline.fit/c/rede-vida/
+- Outros|https://megacanaisonline.fit/c/sbt-rj/
+- Outros|https://megacanaisonline.fit/c/sbt-sp/
+- Outros|https://megacanaisonline.fit/c/sexy-hot/
+- Outros|https://megacanaisonline.fit/c/sony-channel/
+- Outros|https://megacanaisonline.fit/c/space/
+- Outros|https://megacanaisonline.fit/c/sportv-2/
+- Outros|https://megacanaisonline.fit/c/sportv-3/
+- Outros|https://megacanaisonline.fit/c/sportv-4/
+- Outros|https://megacanaisonline.fit/c/sportv/
+- Outros|https://megacanaisonline.fit/c/sportynet-1/
+- Outros|https://megacanaisonline.fit/c/sportynet-2/
+- Outros|https://megacanaisonline.fit/c/sportynet-3/
+- Outros|https://megacanaisonline.fit/c/sportynet/
+- Outros|https://megacanaisonline.fit/c/star-channel/
+- Outros|https://megacanaisonline.fit/c/studio-universal/
+- Outros|https://megacanaisonline.fit/c/tcm/
+- Outros|https://megacanaisonline.fit/c/telecine-action/
+- Outros|https://megacanaisonline.fit/c/telecine-cult/
+- Outros|https://megacanaisonline.fit/c/telecine-fun/
+- Outros|https://megacanaisonline.fit/c/telecine-pipoca/
+- Outros|https://megacanaisonline.fit/c/telecine-premium/
+- Outros|https://megacanaisonline.fit/c/telecine-touch/
+- Outros|https://megacanaisonline.fit/c/tlc/
+- Outros|https://megacanaisonline.fit/c/tnt-novelas/
+- Outros|https://megacanaisonline.fit/c/tnt-series/
+- Outros|https://megacanaisonline.fit/c/tnt/
+- Outros|https://megacanaisonline.fit/c/tv-pai-eterno/
+- Outros|https://megacanaisonline.fit/c/ufc-fight-pass/
+- Outros|https://megacanaisonline.fit/c/universal/
+- Outros|https://megacanaisonline.fit/c/warnerchannel/
+- Outros|https://megacanaisonline.fit/c/xsports/
